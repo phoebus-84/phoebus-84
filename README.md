@@ -52,6 +52,6 @@ Since 2022, with Dyne.org and Forkbomb.
 
 Give me a codebase I have never seen and a bug or a feature, and I will ship it without further instructions. Most of the stacks above I learned that way, on the project that needed them: React in 2022, Svelte in 2023, mobile in 2024, Go in 2025. Learning the next one is the part of the job I like most.
 
-Since late 2025 I work by directing coding agents, several in parallel, and I build the tools for it. Sergio went from its first commit to 834 commits and a release in five months.
+Since late 2025 I work by directing coding agents, several in parallel, and I build the tools for it. Since its first commit in July 2026, Sergio has reached more than 1,000 commits, 130 merged pull requests and four releases.
 
 I am open to new work, remote, contract or employment. Write to [ennio@dyne.org](mailto:ennio@dyne.org).
